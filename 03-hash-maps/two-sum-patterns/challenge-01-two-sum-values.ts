@@ -19,7 +19,7 @@ Requirements:
 
 const returnValue = (nums: number[], target: number):number[] => {
 
-    let myHashMap = new Map();
+    let myHashMap = new Map<number, undefined>();
 
     for (let i = 0; i < nums.length; i++){
         let remainingNumber = target - nums[i];
